@@ -304,6 +304,10 @@ tells the story end-to-end: `order_placed` → `scenario_set` →
 Errors are mapped: 429 rate limited (with `retry-after-ms`), 503 stale
 market, 422 insufficient free funds, 400 bad request.
 
+## How I built this
+
+Built with heavy use of Claude Code as a pair programmer. What is meant to be judged here is the design: the decisions and tradeoffs above are written down so they can be questioned, and the invariants they rely on are enforced by the database and checked by the test suite rather than asserted in prose.
+
 ## Project layout
 
 ```
